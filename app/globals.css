@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --font-geist: ui-sans-serif, system-ui, -apple-system, "Helvetica Neue", sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --font-display: var(--font-geist);
+    --font-cn: "PingFang SC", "Source Han Sans CN", "Microsoft YaHei", sans-serif;
+  }
+
+  html {
+    @apply bg-bg text-fg antialiased;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-bg text-fg;
+    font-feature-settings: "ss01", "ss03", "cv11";
+  }
+
+  ::selection {
+    background: rgba(139, 92, 246, 0.35);
+    color: #fff;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.06);
+    border-radius: 999px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+  ::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.12); background-clip: content-box; border: 2px solid transparent; }
+}
+
+@layer components {
+  /* Gradient text utility */
+  .text-grad {
+    @apply bg-clip-text text-transparent bg-grad-brand;
+  }
+
+  /* Card with gradient hairline border */
+  .glass-card {
+    @apply relative rounded-2xl bg-bg-subtle/60 backdrop-blur-md;
+    background-image:
+      linear-gradient(rgba(13,11,28,0.6), rgba(13,11,28,0.6)),
+      linear-gradient(135deg, rgba(59,130,246,0.18), rgba(139,92,246,0.18));
+    background-origin: border-box;
+    background-clip: padding-box, border-box;
+    border: 1px solid transparent;
+  }
+
+  /* Inner divider */
+  .hairline { @apply border-t border-border; }
+
+  /* Mono numerals (tabular figures) */
+  .num { font-variant-numeric: tabular-nums; font-feature-settings: "tnum"; }
+
+  /* Scrim background grid */
+  .grid-bg {
+    background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.04) 1px, transparent 0);
+    background-size: 24px 24px;
+  }
+
+  /* Pill */
+  .pill {
+    @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium border border-border bg-bg-subtle/60 text-fg-muted;
+  }
+
+  /* Glow ring */
+  .ring-grad {
+    box-shadow: 0 0 0 1px rgba(255,255,255,0.06), 0 0 80px -20px rgba(99,102,241,0.45);
+  }
+
+  /* Shimmer for skeleton */
+  .shimmer {
+    background: linear-gradient(110deg, transparent 35%, rgba(255,255,255,0.06) 50%, transparent 65%);
+    background-size: 200% 100%;
+    @apply animate-shimmer;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

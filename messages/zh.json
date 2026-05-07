@@ -1,0 +1,138 @@
+{
+  "site": {
+    "name": "安增平",
+    "title": "资深产品架构师 · 量化决策方向",
+    "description": "用指标驱动 × 因子化建模 × 实验闭环 的量化方法为复杂业务提供智能决策产品",
+    "tagline": "Decision through quantification."
+  },
+  "nav": {
+    "home": "首页",
+    "about": "关于",
+    "work": "履历",
+    "strategies": "作品集",
+    "research": "研究笔记",
+    "now": "当下",
+    "uses": "工具栈",
+    "contact": "联系",
+    "resume": "简历"
+  },
+  "hero": {
+    "name": "安增平",
+    "role": "Senior Product Architect",
+    "subRole": "资深产品架构师 · 量化决策方向",
+    "lead": "用 量化方法 × 大模型 Agent × 产品架构 三栈复合，把复杂业务变为可验证、可解释、可迭代的智能决策产品。",
+    "ctaPrimary": "查看作品集",
+    "ctaSecondary": "在线简历",
+    "metricLabel": "Last factor IC",
+    "updatedLabel": "Updated"
+  },
+  "stacks": {
+    "heading": "三栈复合 · 反 35 岁危机定位",
+    "ai": {
+      "title": "大模型 / AI Agent 工程化",
+      "tags": ["Qwen LoRA/QLoRA", "NL2SQL", "RAG", "多 Agent 协作", "SHAP 决策归因"]
+    },
+    "quant": {
+      "title": "量化决策方法论",
+      "tags": ["因子工程 IC/IR", "A/B 实验 CUPED/MDE", "因果归因 DID/DoubleML", "效果度量框架"]
+    },
+    "product": {
+      "title": "产品架构与交付",
+      "tags": ["PMP × 8 年交付", "跨机构 25+ 人团队", "招投标 / 行业交付 / 敏捷 / 瀑布"]
+    }
+  },
+  "dashboard": {
+    "heading": "Performance Dashboard",
+    "sub": "把简历核心成果作为可视化绩效面板，所有数据均来自真实项目战绩",
+    "metrics": {
+      "factors": { "label": "决策样本 / 因子库", "value": "5", "unit": "万+ 条", "delta": "+45 000" },
+      "indicators": { "label": "量化指标体系", "value": "12", "unit": "项", "delta": "IC / IR / 鲁棒性" },
+      "latency": { "label": "实时因子计算延迟", "value": "<200", "unit": "ms", "delta": "Redis × HBase 分层" },
+      "operatorRate": { "label": "决策算子上线率", "value": "90", "unit": "%+", "delta": "12+ 类业务算子" },
+      "team": { "label": "团队规模", "value": "8 / 25", "unit": "人", "delta": "中台 / 跨机构" },
+      "revenue": { "label": "年增量营收", "value": "1500", "unit": "万元", "delta": "网易有道精品课" }
+    }
+  },
+  "featured": {
+    "heading": "Featured Strategies",
+    "viewAll": "查看全部作品 →"
+  },
+  "research": {
+    "heading": "Latest Research Notes",
+    "viewAll": "全部研究 →",
+    "minRead": "分钟阅读"
+  },
+  "github": {
+    "heading": "GitHub Activity",
+    "viewProfile": "GitHub 主页 →"
+  },
+  "footer": {
+    "copyright": "© 2026 安增平 · An Zengping. All rights reserved.",
+    "builtWith": "用 Next.js 14 · Tailwind · Framer Motion · MDX 构建"
+  },
+  "cmd": {
+    "placeholder": "搜索页面 / 作品 / 文章…",
+    "navHeading": "导航",
+    "themeHeading": "主题",
+    "localeHeading": "语言",
+    "themeLight": "切换为浅色",
+    "themeDark": "切换为暗色",
+    "localeZh": "简体中文",
+    "localeEn": "English"
+  },
+  "about": {
+    "title": "关于我",
+    "lead": "8 年技术管理 · 4 年大模型 / 数据中台 · 3 年中台与交付负责人",
+    "bio": [
+      "我是安增平，1993 年生于北京，硕士毕业于宁夏大学计算机技术专业。8 年职业生涯里，我聚焦于把复杂业务做成可量化的决策产品 —— 从中国电子科技集团的金融期货数据平台架构起步，在 Momenta 主导自动驾驶数据闭环，在网易有道带教育中台业务（中台业务负责人 + 8 人产品研发团队），在北京大数据先进技术研究院担任国家级 AI 评估系统资深架构师（25+ 人产学研协同团队），目前在东方国信担任大模型系统架构师。",
+      "在每一段经历里，我都在做同一件事：把复杂的业务问题抽象为「指标-因子-实验-归因-产品化」的五段闭环。这套方法论让我能在自动驾驶、教育、政务、工业、金融多个场景之间灵活切换，并形成了我作为产品架构师最核心的可迁移资产。",
+      "33 岁这年，我决定把自己更明确地定位为「资深产品架构师 · 量化决策方向」—— 用大模型 Agent 工程化能力 × 量化方法论 × 产品架构与交付经验，做能够长期沉淀、越老越值钱的产品工作。这个网站就是我的内容护城河，记录我的方法论、作品、思考与持续输出。"
+    ],
+    "methodology": "量化产品架构方法论"
+  },
+  "work": {
+    "title": "工作经历",
+    "lead": "一套量化决策方法论 · 贯穿不同业务场景与交付形态"
+  },
+  "strategies": {
+    "title": "作品集 · Strategies",
+    "lead": "把每一个产品都作为一个 Alpha 策略来设计、验证、归因、迭代",
+    "metrics": {
+      "ic": "IC",
+      "sharpe": "Sharpe",
+      "team": "Team",
+      "users": "Users",
+      "revenue": "Revenue",
+      "accuracy": "Accuracy"
+    }
+  },
+  "researchPage": {
+    "title": "研究笔记 · Research Notes",
+    "lead": "量化产品架构 / 大模型 Agent / 因子工程 / 复盘"
+  },
+  "now": {
+    "title": "当下 · Now",
+    "lead": "本月在做什么"
+  },
+  "uses": {
+    "title": "工具栈 · Uses",
+    "lead": "我每天使用的硬件、软件、订阅服务与学习资源"
+  },
+  "contact": {
+    "title": "联系",
+    "lead": "如果您是猎头 / HR / 同行，欢迎通过任意渠道联系我",
+    "email": "邮箱",
+    "phone": "电话",
+    "wechat": "微信",
+    "github": "GitHub",
+    "rss": "RSS"
+  },
+  "resumePage": {
+    "title": "简历",
+    "lead": "网页版完整简历，可一键下载 PDF",
+    "download": "下载 PDF",
+    "downloadZh": "下载 PDF（中文）",
+    "downloadEn": "下载 PDF（English）",
+    "alsoDownload": "也可下载英文版 →"
+  }
+}

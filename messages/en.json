@@ -1,0 +1,138 @@
+{
+  "site": {
+    "name": "An Zengping",
+    "title": "Senior Product Architect · Quant Decision",
+    "description": "Quant-driven product architecture with LLM agents, factor engineering, and experiment-based decision loops",
+    "tagline": "Decision through quantification."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "work": "Work",
+    "strategies": "Strategies",
+    "research": "Research",
+    "now": "Now",
+    "uses": "Uses",
+    "contact": "Contact",
+    "resume": "Resume"
+  },
+  "hero": {
+    "name": "An Zengping",
+    "role": "Senior Product Architect",
+    "subRole": "Quant Decision · LLM Agents · Product Architecture",
+    "lead": "Turning complex business into verifiable, explainable, iterable decision products — through quant methods × LLM agents × product architecture.",
+    "ctaPrimary": "View Strategies",
+    "ctaSecondary": "Online Resume",
+    "metricLabel": "Last factor IC",
+    "updatedLabel": "Updated"
+  },
+  "stacks": {
+    "heading": "Three-Stack Composite · Future-Proof Positioning",
+    "ai": {
+      "title": "LLM / AI Agent Engineering",
+      "tags": ["Qwen LoRA/QLoRA", "NL2SQL", "RAG", "Multi-Agent", "SHAP Attribution"]
+    },
+    "quant": {
+      "title": "Quant Decision Methodology",
+      "tags": ["Factor IC/IR", "A/B + CUPED/MDE", "DID/DoubleML", "Effect Measurement"]
+    },
+    "product": {
+      "title": "Product Architecture & Delivery",
+      "tags": ["PMP × 8y delivery", "25+ cross-org team", "Bid / Industry / Agile / Waterfall"]
+    }
+  },
+  "dashboard": {
+    "heading": "Performance Dashboard",
+    "sub": "Real numbers from real projects — visualized as a quant-style performance panel",
+    "metrics": {
+      "factors": { "label": "Decision Samples / Factor Library", "value": "50K+", "unit": "rows", "delta": "+45 000" },
+      "indicators": { "label": "Quant Indicator System", "value": "12", "unit": "metrics", "delta": "IC / IR / Robustness" },
+      "latency": { "label": "Real-time Factor Latency", "value": "<200", "unit": "ms", "delta": "Redis × HBase tiered" },
+      "operatorRate": { "label": "Decision Operator Launch Rate", "value": "90", "unit": "%+", "delta": "12+ business operators" },
+      "team": { "label": "Team Size", "value": "8 / 25", "unit": "people", "delta": "Mid-platform / Cross-org" },
+      "revenue": { "label": "Annual Revenue Lift", "value": "¥15M", "unit": "+", "delta": "Youdao Premium Course" }
+    }
+  },
+  "featured": {
+    "heading": "Featured Strategies",
+    "viewAll": "View all strategies →"
+  },
+  "research": {
+    "heading": "Latest Research Notes",
+    "viewAll": "All research →",
+    "minRead": "min read"
+  },
+  "github": {
+    "heading": "GitHub Activity",
+    "viewProfile": "GitHub Profile →"
+  },
+  "footer": {
+    "copyright": "© 2026 An Zengping. All rights reserved.",
+    "builtWith": "Built with Next.js 14 · Tailwind · Framer Motion · MDX"
+  },
+  "cmd": {
+    "placeholder": "Search pages, strategies, posts…",
+    "navHeading": "Navigation",
+    "themeHeading": "Theme",
+    "localeHeading": "Language",
+    "themeLight": "Switch to light",
+    "themeDark": "Switch to dark",
+    "localeZh": "简体中文",
+    "localeEn": "English"
+  },
+  "about": {
+    "title": "About",
+    "lead": "8 yrs of tech leadership · 4 yrs LLM / data platform · 3 yrs mid-platform & delivery owner",
+    "bio": [
+      "I'm An Zengping, born 1993 in Beijing, with a Master's in Computer Technology from Ningxia University. My 8-year career has been a single thread — turning complex business into quantifiable decision products: starting at China Electronics Technology Group with futures-data platform architecture, then leading the autonomous-driving data loop at Momenta, owning the education mid-platform business at NetEase Youdao (mid-platform owner + 8-person product team), serving as Senior Architect of national-level AI evaluation systems at the Beijing Institute of Advanced Data Technologies (25+ cross-org research team), and currently working as LLM System Architect at BII (Dongfang Guoxin).",
+      "In every role I have been doing the same thing: abstracting complex business into a five-stage loop — Indicator → Factor → Experiment → Attribution → Productization. This methodology lets me move fluidly across autonomous driving, education, government, industrial and finance — and is the most transferable asset I bring as a product architect.",
+      "At 33, I am repositioning explicitly as a Senior Product Architect for Quant Decisions — combining LLM-agent engineering, quantitative methodology, and product architecture & delivery experience to do work that compounds, work that gets more valuable with age. This site is my content moat: the home for my methodology, work, thinking, and continuous output."
+    ],
+    "methodology": "Quant Product Architecture Methodology"
+  },
+  "work": {
+    "title": "Work Experience",
+    "lead": "One quant-decision methodology · across business scenarios and delivery modes"
+  },
+  "strategies": {
+    "title": "Strategies",
+    "lead": "Designing every product as an alpha strategy: hypothesize, verify, attribute, iterate.",
+    "metrics": {
+      "ic": "IC",
+      "sharpe": "Sharpe",
+      "team": "Team",
+      "users": "Users",
+      "revenue": "Revenue",
+      "accuracy": "Accuracy"
+    }
+  },
+  "researchPage": {
+    "title": "Research Notes",
+    "lead": "Quant Product Architecture / LLM Agents / Factor Engineering / Retrospectives"
+  },
+  "now": {
+    "title": "Now",
+    "lead": "What I'm working on this month"
+  },
+  "uses": {
+    "title": "Uses",
+    "lead": "Hardware, software, services and learning resources I use daily"
+  },
+  "contact": {
+    "title": "Contact",
+    "lead": "Recruiters, HR, fellow practitioners — feel free to reach out via any channel",
+    "email": "Email",
+    "phone": "Phone",
+    "wechat": "WeChat",
+    "github": "GitHub",
+    "rss": "RSS"
+  },
+  "resumePage": {
+    "title": "Resume",
+    "lead": "Full online resume, downloadable as PDF",
+    "download": "Download PDF",
+    "downloadZh": "Download PDF (中文)",
+    "downloadEn": "Download PDF (English)",
+    "alsoDownload": "Also download Chinese version →"
+  }
+}
