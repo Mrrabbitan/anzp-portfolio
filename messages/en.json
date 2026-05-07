@@ -27,7 +27,7 @@
     "updatedLabel": "Updated"
   },
   "stacks": {
-    "heading": "Three-Stack Composite · Future-Proof Positioning",
+    "heading": "Three-Stack Composite · Repositioned at 30",
     "ai": {
       "title": "LLM / AI Agent Engineering",
       "tags": ["Qwen LoRA/QLoRA", "NL2SQL", "RAG", "Multi-Agent", "SHAP Attribution"]
@@ -38,7 +38,7 @@
     },
     "product": {
       "title": "Product Architecture & Delivery",
-      "tags": ["PMP × 8y delivery", "25+ cross-org team", "Bid / Industry / Agile / Waterfall"]
+      "tags": ["PMP × 9y delivery", "25+ cross-org team", "Bid / Industry / Agile / Waterfall"]
     }
   },
   "dashboard": {
@@ -82,11 +82,11 @@
   },
   "about": {
     "title": "About",
-    "lead": "8 yrs of tech leadership · 4 yrs LLM / data platform · 3 yrs mid-platform & delivery owner",
+    "lead": "9 yrs of tech & management · 4 yrs LLM & factor mining · 3 yrs model & product architect",
     "bio": [
-      "I'm An Zengping, born 1993 in Beijing, with a Master's in Computer Technology from Ningxia University. My 8-year career has been a single thread — turning complex business into quantifiable decision products: starting at China Electronics Technology Group with futures-data platform architecture, then leading the autonomous-driving data loop at Momenta, owning the education mid-platform business at NetEase Youdao (mid-platform owner + 8-person product team), serving as Senior Architect of national-level AI evaluation systems at the Beijing Institute of Advanced Data Technologies (25+ cross-org research team), and currently working as LLM System Architect at BII (Dongfang Guoxin).",
+      "I'm An Zengping, born 1993 in Beijing, with a Master's in Computer Technology from Ningxia University. My 9-year career has been a single thread — turning complex business into quantifiable decision products: starting at China Electronics Technology Group with futures-data platform architecture, then leading the autonomous-driving data loop at Momenta, owning the education mid-platform business at NetEase Youdao (mid-platform owner + 8-person product team), serving as Senior Architect of national-level AI evaluation systems at the Beijing Institute of Advanced Data Technologies (25+ cross-org research team), and currently working as LLM System Architect at BII (Dongfang Guoxin) — focused on financial decision LLMs and factor mining.",
       "In every role I have been doing the same thing: abstracting complex business into a five-stage loop — Indicator → Factor → Experiment → Attribution → Productization. This methodology lets me move fluidly across autonomous driving, education, government, industrial and finance — and is the most transferable asset I bring as a product architect.",
-      "At 33, I am repositioning explicitly as a Senior Product Architect for Quant Decisions — combining LLM-agent engineering, quantitative methodology, and product architecture & delivery experience to do work that compounds, work that gets more valuable with age. This site is my content moat: the home for my methodology, work, thinking, and continuous output."
+      "At 30, I am repositioning explicitly as a Senior Product Architect for Quant Decisions — combining LLM-agent engineering, factor-mining methodology, and product architecture & delivery experience to do work that compounds, work that gets more valuable with age. This site is my content moat: the home for my methodology, work, thinking, and continuous output."
     ],
     "methodology": "Quant Product Architecture Methodology"
   },

@@ -35,8 +35,8 @@ export const resumeMeta = {
   positioning: {
     sectionTitle: { zh: "职业定位", en: "Career Positioning" } satisfies Bi,
     lead: {
-      zh: "8 年技术管理 · 4 年大模型 / 数据中台 · 3 年中台与交付负责人。把复杂业务抽象为「指标 → 因子 → 实验 → 归因 → 产品化」五段闭环，跨自动驾驶、教育、政务、工业、金融多场景沉淀同一套方法论。33 岁明确定位为资深产品架构师 · 量化决策方向，做能够长期沉淀、越老越值钱的产品工作。",
-      en: "8 yrs of tech leadership · 4 yrs LLM / data platform · 3 yrs mid-platform & delivery owner. Abstracting complex business into a five-stage loop — Indicator → Factor → Experiment → Attribution → Productization — and applying it across autonomous driving, education, government, industrial and finance. Repositioned at 33 as Senior Product Architect for Quant Decisions: work that compounds, work that gets more valuable with age.",
+      zh: "9 年技术 + 管理 · 4 年大模型 + 因子挖掘 · 3 年模型与产品架构师。把复杂业务抽象为「指标 → 因子 → 实验 → 归因 → 产品化」五段闭环，跨自动驾驶、教育、政务、工业、金融多场景沉淀同一套方法论。30 岁明确定位为资深产品架构师 · 量化决策方向，做能够长期沉淀、越老越值钱的产品工作。",
+      en: "9 yrs of tech & management · 4 yrs LLM & factor mining · 3 yrs model & product architect. Abstracting complex business into a five-stage loop — Indicator → Factor → Experiment → Attribution → Productization — and applying it across autonomous driving, education, government, industrial and finance. Repositioned at 30 as Senior Product Architect for Quant Decisions: work that compounds, work that gets more valuable with age.",
     } satisfies Bi,
     stacks: [
       {
@@ -54,7 +54,7 @@ export const resumeMeta = {
       },
       {
         title: { zh: "产品架构与交付", en: "Product Architecture & Delivery" },
-        items: ["PMP × 8y delivery", "25+ cross-org team", "Bid / Industry / Agile / Waterfall"],
+        items: ["PMP × 9y delivery", "25+ cross-org team", "Bid / Industry / Agile / Waterfall"],
       },
     ],
   },
@@ -99,8 +99,8 @@ export const resumeMeta = {
         index: "05",
         name: { zh: "产品化交付", en: "Productization & Delivery" } satisfies Bi,
         desc: {
-          zh: "封装为决策算子、Agent 与中台组件；PMP × 8 年交付、25+ 跨机构团队、招投标 / 敏捷 / 瀑布全形态",
-          en: "Packaged as decision operators, agents and mid-platform components; PMP delivery × 8y; 25+ cross-org; full-mode delivery.",
+          zh: "封装为决策算子、Agent 与中台组件；PMP × 9 年交付、25+ 跨机构团队、招投标 / 敏捷 / 瀑布全形态",
+          en: "Packaged as decision operators, agents and mid-platform components; PMP delivery × 9y; 25+ cross-org; full-mode delivery.",
         } satisfies Bi,
       },
     ],
@@ -116,8 +116,8 @@ export const resumeMeta = {
     sectionTitle: { zh: "自我评价", en: "Self Assessment" } satisfies Bi,
     bullets: [
       {
-        zh: "复合栈架构师：大模型 Agent 工程化 × 量化决策方法论 × 产品架构与交付，三栈复合避免 35 岁中年危机",
-        en: "Composite-stack architect: LLM-agent engineering × quant methodology × product architecture & delivery — a future-proof three-stack positioning.",
+        zh: "复合栈架构师：大模型 Agent 工程化 × 量化决策方法论 × 产品架构与交付，三栈复合 · 30 岁完成产品架构师转身",
+        en: "Composite-stack architect: LLM-agent engineering × quant methodology × product architecture & delivery — repositioned at 30 as a senior product architect.",
       },
       {
         zh: "可迁移方法论：「指标-因子-实验-归因-产品化」五段闭环，已在自动驾驶 / 教育 / 政务 / 工业 / 金融 5 个场景跑通",

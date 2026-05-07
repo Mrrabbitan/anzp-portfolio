@@ -10,6 +10,11 @@ export type Strategy = {
   github?: string;
   demo?: string;
   featured?: boolean;
+  /**
+   * Repository visibility — used to render NDA-locked cards for private work.
+   * Defaults to "public" when omitted.
+   */
+  visibility?: "public" | "private";
 };
 
 export const strategies: Strategy[] = [
@@ -77,7 +82,8 @@ export const strategies: Strategy[] = [
       { label: "Indicators", value: "12" },
       { label: "Cross-org team", value: "25+" }
     ],
-    featured: true
+    featured: true,
+    visibility: "private"
   },
   {
     slug: "llm-pretrain-data-platform",
@@ -98,7 +104,8 @@ export const strategies: Strategy[] = [
       { label: "Cleaning efficiency", value: "+40%", positive: true },
       { label: "Downstream accuracy", value: "89%", positive: true },
       { label: "Availability", value: "99.9%", positive: true }
-    ]
+    ],
+    visibility: "private"
   },
   {
     slug: "dataset-quality-platform",
@@ -118,7 +125,8 @@ export const strategies: Strategy[] = [
       { label: "Detection accuracy", value: "92%", positive: true },
       { label: "Error rate", value: "<0.3%", positive: true },
       { label: "Daily evaluated", value: "5GB+", positive: true }
-    ]
+    ],
+    visibility: "private"
   },
   {
     slug: "outbound-engine",
@@ -139,7 +147,8 @@ export const strategies: Strategy[] = [
       { label: "Pickup rate", value: "+25%", positive: true },
       { label: "Daily reach", value: "100k+" }
     ],
-    featured: true
+    featured: true,
+    visibility: "private"
   },
   {
     slug: "data-loop-platform",
@@ -159,7 +168,8 @@ export const strategies: Strategy[] = [
       { label: "On-device latency", value: "<100ms", positive: true },
       { label: "Pipeline accuracy", value: "96%", positive: true },
       { label: "Parallel programs", value: "3" }
-    ]
+    ],
+    visibility: "private"
   },
   {
     slug: "futures-data-platform",
@@ -179,7 +189,8 @@ export const strategies: Strategy[] = [
       { label: "Concurrency", value: "5000+" },
       { label: "API response", value: "<200ms", positive: true },
       { label: "Recovery time", value: "2h → 15min", positive: true }
-    ]
+    ],
+    visibility: "private"
   },
   {
     slug: "logistics-network-viz",
@@ -198,7 +209,8 @@ export const strategies: Strategy[] = [
     metrics: [
       { label: "Live entities", value: "100k+" },
       { label: "Map ops latency", value: "<300ms", positive: true }
-    ]
+    ],
+    visibility: "private"
   }
 ];
 

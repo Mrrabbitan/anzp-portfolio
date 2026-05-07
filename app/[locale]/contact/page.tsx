@@ -31,20 +31,20 @@ export default function ContactPage({ params: { locale } }: { params: { locale: 
   return (
     <Section>
       <SectionHeader eyebrow="01 · Contact" title={t("title")} description={t("lead")} />
-      <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-3 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5">
         {items.map((it) => {
           const Icon = it.icon;
           const Inner = (
             <Card className="h-full transition-transform group-hover:-translate-y-0.5">
-              <CardContent className="flex items-center gap-4 p-5">
-                <div className="grid h-10 w-10 place-items-center rounded-xl border border-border-strong bg-bg/60 text-grad">
-                  <Icon className="h-4 w-4" />
+              <CardContent className="flex flex-col items-center gap-3 p-5 text-center">
+                <div className="grid h-12 w-12 place-items-center rounded-xl border border-border-strong bg-bg/60 text-grad transition-shadow group-hover:shadow-glow">
+                  <Icon className="h-5 w-5" />
                 </div>
-                <div className="flex-1">
+                <div className="flex-1 min-w-0 w-full">
                   <div className="text-[10px] uppercase tracking-[0.18em] text-fg-subtle">
                     {it.label}
                   </div>
-                  <div className="num text-sm text-fg group-hover:text-grad">
+                  <div className="num mt-0.5 truncate text-xs text-fg group-hover:text-grad">
                     {it.value}
                   </div>
                 </div>

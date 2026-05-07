@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { motion } from "framer-motion";
-import { ArrowUpRight, Github } from "lucide-react";
+import { ArrowUpRight, Github, Lock } from "lucide-react";
 import { Section, SectionHeader } from "@/components/ui/section";
 import { Card, CardContent } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -70,6 +70,14 @@ export default function StrategiesPage() {
                         {s.status}
                       </Badge>
                       <Badge tone="muted">{s.category}</Badge>
+                      {s.visibility === "private" && (
+                        <span
+                          className="inline-flex items-center gap-1 rounded-full border border-amber-500/40 bg-amber-500/10 px-2 py-0.5 text-[10px] font-medium uppercase tracking-[0.16em] text-amber-300"
+                          title="Private repo · NDA-protected"
+                        >
+                          <Lock className="h-2.5 w-2.5" /> Private · NDA
+                        </span>
+                      )}
                     </div>
                     <span className="num text-xs text-fg-subtle">{s.date}</span>
                   </div>
@@ -106,7 +114,7 @@ export default function StrategiesPage() {
                       ))}
                     </div>
                     <div className="flex items-center gap-1">
-                      {s.github && (
+                      {s.github && s.visibility !== "private" && (
                         <a
                           href={s.github}
                           target="_blank"
@@ -116,6 +124,14 @@ export default function StrategiesPage() {
                         >
                           <Github className="h-3.5 w-3.5" />
                         </a>
+                      )}
+                      {s.visibility === "private" && (
+                        <span
+                          aria-label="Private NDA"
+                          className="rounded-full border border-amber-500/30 bg-amber-500/10 p-1.5 text-amber-300"
+                        >
+                          <Lock className="h-3.5 w-3.5" />
+                        </span>
                       )}
                       <Link
                         href={`/${locale}/strategies/${s.slug}`}

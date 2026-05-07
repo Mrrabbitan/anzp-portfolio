@@ -21,24 +21,44 @@ export const work: WorkItem[] = [
     period: "2025.08 — Now",
     location: "Beijing",
     current: true,
-    tags: ["Qwen LoRA", "NL2SQL", "SHAP", "因子库", "Decision Operators"],
+    tags: [
+      "Qwen LoRA",
+      "NL2SQL",
+      "SHAP 决策归因",
+      "因子工程",
+      "金融决策算子",
+      "实验中台"
+    ],
     highlights: [
       {
-        zh: "基于 Qwen 主导落地 LoRA / QLoRA 微调，构建 4.5 万+ 条决策样本指令集；将「业务问数 → SQL 翻译 → 决策归因」封装为可复用的产品组件",
-        en: "Led Qwen LoRA/QLoRA fine-tuning, built 45k+ decision-sample instruction sets, productized 'NL2SQL → decision attribution' into reusable components"
+        zh: "量化决策因子库：构建 4.5 万+ 条决策样本指令集，将「业务问数 → SQL 翻译 → SHAP 决策归因」封装为可复用的金融决策算子，参照 IC / IR 因子工程语言形成可观测的因子契约",
+        en: "Quant decision factor library: built 45k+ decision-sample instruction sets, packaged 'NL2SQL → SHAP attribution' into reusable financial decision operators with IC/IR-style factor contracts"
       },
       {
-        zh: "完成 12+ 类业务决策算子开发，90%+ 上线率，覆盖知识平台、政企、北分等多业务线",
-        en: "Shipped 12+ decision operators with 90%+ launch rate across multiple business lines"
+        zh: "NL2SQL 智能问数引擎：落地知识平台 / 政企 / 北分多业务线，覆盖财务 KPI 异常排查、监管报表生成、风控指标快速定位等金融场景，schema 翻译准确率 92%+",
+        en: "NL2SQL business-query engine across knowledge / enterprise / branch lines, covering KPI triage, regulatory reporting, risk lookup; 92%+ schema accuracy"
       },
       {
-        zh: "构建 5 万+ 条多场景因子样本库；自动脱敏 98%+ 准确率、半自动标注 +40% 效率，累计节省标注工时 200+ 小时",
-        en: "Built 50k+ multi-scenario factor library; 98%+ auto-redaction accuracy; +40% labeling efficiency; saved 200+ hours"
+        zh: "基于 Qwen 系列主导 LoRA / QLoRA 低秩微调，构建金融决策类大模型工程化基线（4.5 万指令样本、12 项业务算子、Git+DVC 数据版本管理、4-bit NF4 量化部署）",
+        en: "Owned Qwen LoRA/QLoRA fine-tuning baseline for finance decisions (45k instructions, 12 operators, Git+DVC data versioning, 4-bit NF4 quantized deploy)"
+      },
+      {
+        zh: "因子稳定性监控：5 万+ 多场景因子样本库（敏感词过滤 / 意图识别 / 决策证据），自动脱敏 98%+ 准确率，半自动标注 +40% 效率，缺失值 ≤5%、标注一致性 ≥95%，累计节省 200+ 标注工时",
+        en: "Factor stability monitoring on 50k+ samples (filtering / intent / evidence); 98%+ auto-redaction; +40% labeling efficiency; ≤5% missing, ≥95% inter-annotator agreement; saved 200+ hours"
+      },
+      {
+        zh: "8 卡 GPU 实验中台 + Docker 标准化，把「模型训练 → 回测验证 → 上线归因」做成量化研究流水线（参考 backtrader 思路），决策算子上线率 90%+",
+        en: "8-GPU experiment platform + Docker standardization, turning 'train → backtest → attribute' into a quant research pipeline (backtrader-inspired); 90%+ operator launch rate"
+      },
+      {
+        zh: "决策可解释性引擎：引入 SHAP 归因为黑盒模型提供合规与信任基础，对接金融客户审计需求，作为策略产品的合规与可信底座",
+        en: "Decision explainability engine: SHAP attribution gives black-box models compliance footing, plugging into financial-audit requirements as the trust foundation"
       }
     ],
     metrics: [
       { label: "Operator launch rate", value: "90%+" },
       { label: "Instruction samples", value: "45k+" },
+      { label: "Factor library", value: "50k+" },
       { label: "Hours saved", value: "200+" }
     ]
   },
